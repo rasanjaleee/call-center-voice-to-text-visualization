@@ -156,6 +156,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+.venv/
 
 # Spyder project settings
 .spyderproject
@@ -220,8 +221,13 @@ __marimo__/
 # Python cache
 __pycache__/
 *.py[cod]
+*.pyc
 
 # Sensitive call-centre data
 transcripts/
 transcrips_all/
 classification_results.csv
+
+.vscode/
+
+.env

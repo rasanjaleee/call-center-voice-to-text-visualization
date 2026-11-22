@@ -1,11 +1,9 @@
 # -*- coding: utf-8 -*-
 
 from pathlib import Path
-import csv
 
 from classifier import (
-    compute_graph_frequencies,
-    generate_test_report
+    compute_graph_frequencies
 )
 
 from visualization import (
@@ -30,28 +28,6 @@ def load_transcripts():
 
     return transcripts
 
-def save_csv(rows):
-
-    with open(
-        "classification_results.csv",
-        "w",
-        encoding="utf-8-sig",
-        newline=""
-    ) as f:
-
-        writer = csv.DictWriter(
-            f,
-            fieldnames=[
-                "Transcript",
-                "Sentence",
-                "Detected Labels",
-                "Active Path"
-            ]
-        )
-
-        writer.writeheader()
-        writer.writerows(rows)
-
 def main():
 
     transcripts = load_transcripts()
@@ -67,10 +43,6 @@ def main():
         tree,
         "tree_structure.json"
     )
-
-    rows = generate_test_report(transcripts)
-
-    save_csv(rows)
 
     print("Completed.")
 

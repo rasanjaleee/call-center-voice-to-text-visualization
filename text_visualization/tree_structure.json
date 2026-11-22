@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "41e2ac86-11f6-498c-aa21-af331ff91379",
+  "title": "Call Center Analytics (5)",
+  "root": {
+    "id": "root",
+    "topic": "Call Center Analytics (5)",
+    "children": [
+      {
+        "id": "910e26aa-c37a-40a2-9ed8-10ae4e30d297",
+        "topic": "මාසික බිල්පත (24)",
+        "children": [
+          {
+            "id": "832e63af-6ee9-4d72-af4d-012b53372e1a",
+            "topic": "බිල් විස්තර විමසීම (24)",
+            "children": [
+              {
+                "id": "2b697c02-8487-4c10-9e41-e84b90c55b60",
+                "topic": "විසන්ධි කිරීම (19)",
+                "children": [
+                  {
+                    "id": "1a7cb0e7-9e0a-4f73-8b72-7c1b7676d68e",
+                    "topic": "ගෙවීම සිදු කර ඇත (9)",
+                    "children": [
+                      {
+                        "id": "0e2055a9-9f97-4115-b902-fcb35360eb10",
+                        "topic": "යාවත්කාලීන වී නැත (4)",
+                        "children": [
+                          {
+                            "id": "e7941f31-17e2-4d3f-9aa4-ee1b67206a75",
+                            "topic": "පැමිණිල්ල (1)",
+                            "children": [],
+                            "createdAt": 1795340565376,
+                            "modifiedAt": 1795340565376,
+                            "collapsed": false
+                          }
+                        ],
+                        "createdAt": 1795340565377,
+                        "modifiedAt": 1795340565377,
+                        "collapsed": false
+                      },
+                      {
+                        "id": "9315e341-0119-4394-8444-23791468b7fc",
+                        "topic": "යාවත්කාලීන වී ඇත (2)",
+                        "children": [],
+                        "createdAt": 1795340565377,
+                        "modifiedAt": 1795340565377,
+                        "collapsed": false
+                      }
+                    ],
+                    "createdAt": 1795340565377,
+                    "modifiedAt": 1795340565377,
+                    "collapsed": false
+                  },
+                  {
+                    "id": "12a2bb36-ddcc-4d05-97ac-7c8e57852b28",
+                    "topic": "ප්‍රමාණවත් නොවන ගෙවීම (3)",
+                    "children": [],
+                    "createdAt": 1795340565377,
+                    "modifiedAt": 1795340565377,
+                    "collapsed": false
+                  },
+                  {
+                    "id": "5c8f9acc-5fa2-4eb1-9bc3-7e1e80d84f17",
+                    "topic": "තාවකාලික සම්බන්ධතාව (හැක) (1)",
+                    "children": [],
+                    "createdAt": 1795340565377,
+                    "modifiedAt": 1795340565377,
+                    "collapsed": false
+                  },
+                  {
+                    "id": "8fb94965-173c-495e-93a3-fbd423cf1eed",
+                    "topic": "තාවකාලික සම්බන්ධතාව (නොහැක) (1)",
+                    "children": [],
+                    "createdAt": 1795340565377,
+                    "modifiedAt": 1795340565377,
+                    "collapsed": false
+                  }
+                ],
+                "createdAt": 1795340565377,
+                "modifiedAt": 1795340565377,
+                "collapsed": false
+              }
+            ],
+            "createdAt": 1795340565377,
+            "modifiedAt": 1795340565377,
+            "collapsed": false
+          }
+        ],
+        "createdAt": 1795340565377,
+        "modifiedAt": 1795340565377,
+        "collapsed": false
+      }
+    ],
+    "createdAt": 1795340565378,
+    "modifiedAt": 1795340565378,
+    "collapsed": false
+  },
+  "meta": {
+    "source": "Call Center Analytics"
+  }
+}
